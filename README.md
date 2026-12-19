@@ -14,19 +14,15 @@ PiranaBot is a 24/7, rule-based algorithmic execution and risk management engine
 
 The system operates as an event-driven pipeline separating market data ingestion, deterministic risk evaluation, order execution, and remote human-in-the-loop monitoring.
 
-+-----------------------+       +-------------------------+       +-----------------------+
+```mermaid
+flowchart LR
+    A["Binance Futures API<br/>(Market Data / Stream)"] --> B["Core Decision & Risk<br/>Engine (Private)"]
+    B --> C["Order Execution &<br/>Position Management"]
+    B --> D["Local CLI / PowerShell<br/>Logging & Diagnostics"]
+    C --> E["Two-Way Telegram<br/>Control & Telemetry"]
+    D <--> E
+```
 
-|  Binance Futures API  | ----> |   Core Decision & Risk  | ----> |  Order Execution &    |
-| (Market Data / Stream)|       |   Engine (Private)      |       |  Position Management  |
-+-----------------------+       +-------------------------+       +-----------------------+
-
-                                             |                                |
-                                             v                                v
-                                +-------------------------+       +-----------------------+
-
-                                |  Local CLI / PowerShell | <---> |   Two-Way Telegram    |
-                                |  Logging & Diagnostics  |       |   Control & Telemetry |
-                                +-------------------------+       +-----------------------+
 
 
 Core Infrastructure Components
