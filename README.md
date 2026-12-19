@@ -65,4 +65,4 @@ Verification (Regression)
 Contact & Links
 
 • Live Project: piranabot.com
-• LinkedIn: linkedin.com/in/demirkadir
+• LinkedIn: linkedin.com/company/piranabot
